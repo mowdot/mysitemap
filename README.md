@@ -1,2 +1,0 @@
-# mysitemap
-Javascript Sitemap
